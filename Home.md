@@ -1,3 +1,5 @@
+Welcome to the abertay-dissertation wiki!
+
 ## Table of content
 
 * **[Installation](wiki/Installation)**
