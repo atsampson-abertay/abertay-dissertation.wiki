@@ -1,8 +1,3 @@
-# User guide
-
-
-Welcome to the abertay-dissertation wiki!
-
 ## Table of content
 
 * **[Installation](wiki/Installation)**
@@ -14,6 +9,9 @@ Welcome to the abertay-dissertation wiki!
 * **[Word Count](wiki/Word-Count)**
   * Link 3
 
-* **[Bibliography](wiki/Bibliography)**
+* **[Using Multiple Files](wiki/Using-Multiple-Files)**
   * Link 4
+
+* **[Bibliography](wiki/Bibliography)**
+  * Link 5
 

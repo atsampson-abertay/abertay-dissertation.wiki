@@ -1,2 +1,2 @@
-# Word Count
+## Word Count
 
