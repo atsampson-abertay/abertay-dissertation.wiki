@@ -1,19 +1,19 @@
-# Main Links  
+## Main Links  
 
-> [:house:  Home](Home)  
+[:house:  Home](Home)  
 
-> [:computer:  Installation](Installation) 
+[:computer:  Installation](Installation) 
 
-> [:electric_plug:  Dependencies](Dependencies)  
+[:electric_plug:  Dependencies](Dependencies)  
 
-> [:bar_chart:  Word Count](Word-Count) 
+[:bar_chart:  Word Count](Word-Count) 
 
-> [:open_file_folder:  Using Multiple Files](Using-Multiple-Files)  
+[:open_file_folder:  Using Multiple Files](Using-Multiple-Files)  
 
-> [:books:  Bibliography](Bibliography)  
+[:books:  Bibliography](Bibliography)  
 
-> [:exclamation:  Issues](https://github.com/atsampson-abertay/abertay-dissertation/issues)   
+[:exclamation:  Issues](https://github.com/atsampson-abertay/abertay-dissertation/issues)   
 
-# Resources
+## Resources
 [[:link:  ShareLaTeX Documentation | https://www.sharelatex.com/learn ]]  
   
