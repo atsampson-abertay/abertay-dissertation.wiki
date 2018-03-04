@@ -27,8 +27,8 @@ git clone https://github.com/atsampson-abertay/abertay-dissertation.git
 3. Create directory for your dissertation files. Your directory structure should 
 
 >:file_folder: _your-project-directory_  
-> &nbsp;&nbsp; '- :file_folder: abertay-dissertation  
-> &nbsp;&nbsp; '- :file_folder: _your-dissertation_  
+> &nbsp; '- :file_folder: abertay-dissertation  
+> &nbsp; '- :file_folder: _your-dissertation_  
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; '- :page_facing_up: _your-main.tex_
 
 

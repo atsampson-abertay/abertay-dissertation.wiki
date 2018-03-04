@@ -1,19 +1,22 @@
 Welcome to the abertay-dissertation wiki!
 
-## Table of content
+### Table of content
 
 * **[Installation](wiki/Installation)**
-  * Link 1
+  * [Directory structure](Installation#directory-structure)
+  * [Installing Perl](Installation#installing-perl)
+  * [Compiler Parameters](Installation#compiler-parameters)
+  
 
 * **[Dependencies](wiki/Dependencies)**
-  * Link 2
+  * List of all packages used in the `abertayhons` class 
 
 * **[Word Count](wiki/Word-Count)**
-  * Link 3
+  * Using texcount script to generate the word count statistics
 
 * **[Using Multiple Files](wiki/Using-Multiple-Files)**
-  * Link 4
+  * Some useful guidance how to separate your project sections into multiple source files
 
 * **[Bibliography](wiki/Bibliography)**
-  * Link 5
+  * Bibliogrphy settings
 
