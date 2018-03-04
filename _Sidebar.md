@@ -15,5 +15,6 @@
 [:exclamation:  Issues](https://github.com/atsampson-abertay/abertay-dissertation/issues)   
 
 ## Resources
-[[:link:  ShareLaTeX Documentation | https://www.sharelatex.com/learn ]]  
+:link: <a href="https://www.sharelatex.com/learn" target="_blank">ShareLaTeX Documentation</a>
+
   
